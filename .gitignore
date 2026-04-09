@@ -1,0 +1,5 @@
+node_modules/
+results/**
+!results/README.md
+tmp/
+npm-debug.log*

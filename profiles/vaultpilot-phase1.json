@@ -1,0 +1,17 @@
+{
+  "name": "VaultPilot Phase 1",
+  "project": "Obsidian Vault Automation",
+  "stage": 1,
+  "targetModel": "gpt-5.4-mini",
+  "executionMode": "responses-api-automation",
+  "tasks": [
+    "Inbox organize",
+    "Daily Note summary",
+    "Related note linking"
+  ],
+  "purpose": "Run the stage-1 workflow with Inbox organization, Daily Note summarization, and related note linking as the default maintenance path.",
+  "notes": [
+    "The workflow uses the OpenAI Responses API for note organization, daily summarization, and related-note selection.",
+    "The target API model is gpt-5.4-mini."
+  ]
+}
